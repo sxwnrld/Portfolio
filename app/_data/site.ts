@@ -1,5 +1,5 @@
-import { FaHtml5, FaCss3Alt, FaJs, FaReact, FaVuejs, FaNodeJs, FaPhp, FaPython, FaGit } from "react-icons/fa";
-import { SiTailwindcss, SiSymfony, SiMysql, SiGithub, SiComposer } from "react-icons/si";
+import { FaHtml5, FaCss3Alt, FaJs, FaReact, FaVuejs, FaNodeJs, FaPhp, FaPython, FaGit, FaDocker } from "react-icons/fa";
+import { SiTailwindcss, SiSymfony, SiGithub, SiComposer, SiWordpress } from "react-icons/si";
 
 export const site = {
   firstName: "Sawwan",
@@ -8,7 +8,7 @@ export const site = {
   email: "sawwan7555@gmail.com",
   location: "Île-de-France",
   socials: [
-    { label: "GitHub", handle: "@swnnn768", href: "https://github.com/swnnn768" },
+    { label: "GitHub", handle: "@sxwnrld", href: "https://github.com/sxwnrld" },
     { label: "LinkedIn", handle: "Sawwan Akrour", href: "https://www.linkedin.com/in/sawwan-akrour-03142832b/" },
   ],
 };
@@ -21,38 +21,40 @@ export const navLinks = [
   { href: "/contact", label: "Contact" },
 ];
 
+// color : couleur de la marque, éclaircie si elle est trop sombre sur fond noir
 export const skillCategories = [
   {
     title: "Front-End",
-    description: "Interfaces, intégration et interactivité.",
+    description: "Tout ce qui se passe dans le navigateur.",
     skills: [
-      { icon: FaHtml5, name: "HTML5" },
-      { icon: FaCss3Alt, name: "CSS3" },
-      { icon: FaJs, name: "JavaScript" },
-      { icon: FaReact, name: "React" },
-      { icon: FaVuejs, name: "Vue.js" },
-      { icon: SiTailwindcss, name: "TailwindCSS" },
+      { icon: FaHtml5, name: "HTML5", color: "#E34F26" },
+      { icon: FaCss3Alt, name: "CSS3", color: "#2D8CDB" },
+      { icon: FaJs, name: "JavaScript", color: "#F7DF1E" },
+      { icon: FaReact, name: "React", color: "#61DAFB" },
+      { icon: FaVuejs, name: "Vue.js", color: "#42B883" },
+      { icon: SiTailwindcss, name: "TailwindCSS", color: "#38BDF8" },
     ],
   },
   {
     title: "Back-End",
-    description: "Logique serveur et bases de données.",
+    description: "Côté serveur et base de données.",
     skills: [
-      { icon: FaNodeJs, name: "Node.js" },
-      { icon: FaPhp, name: "PHP" },
-      { icon: SiSymfony, name: "Symfony" },
-      { icon: SiMysql, name: "MySQL" },
-      { icon: FaPython, name: "Python" },
+      { icon: FaNodeJs, name: "Node.js", color: "#6CC24A" },
+      { icon: FaPhp, name: "PHP", color: "#8892BF" },
+      { icon: SiSymfony, name: "Symfony", color: "#F2F1EC" },
+      { icon: SiWordpress, name: "WordPress", color: "#4A9FD8" },
+      { icon: FaPython, name: "Python", color: "#4B8BBE" },
     ],
   },
   {
     title: "Outils",
-    description: "Versionnage et environnement de travail.",
+    description: "Pour versionner et gérer mon code.",
     skills: [
-      { icon: FaGit, name: "Git" },
-      { icon: SiGithub, name: "GitHub" },
-      { icon: SiComposer, name: "Composer" },
-      { icon: SiSymfony, name: "Symfony CLI" },
+      { icon: FaGit, name: "Git", color: "#F05032" },
+      { icon: SiGithub, name: "GitHub", color: "#F2F1EC" },
+      { icon: SiComposer, name: "Composer", color: "#C49A6C" },
+      { icon: SiSymfony, name: "Symfony CLI", color: "#F2F1EC" },
+      { icon: FaDocker, name: "Docker", color: "#2496ED" },
     ],
   },
 ];

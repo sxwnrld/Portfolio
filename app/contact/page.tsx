@@ -19,13 +19,13 @@ export default function ContactPage() {
     <>
       <PageHeader
         eyebrow="Contact"
-        title="Parlons-en."
-        intro="Je recherche actuellement un stage en développement web. Une opportunité, une question ou un projet ? Écrivez-moi, je vous répondrai avec plaisir."
+        title="Écrivez-moi."
+        intro="Je cherche un stage en développement web. Si vous avez une offre ou une question, laissez-moi un message ci-dessous ou écrivez-moi par e-mail."
       />
 
       {/* FORMULAIRE */}
       <section className="container-x pb-24 md:pb-32 grid gap-8 md:grid-cols-12">
-        <h2 className="eyebrow md:col-span-4" data-reveal>
+        <h2 className="eyebrow section-label md:col-span-4" data-reveal>
           Écrire un message
         </h2>
         <div className="md:col-span-8" data-reveal="1">
@@ -35,7 +35,7 @@ export default function ContactPage() {
 
       {/* EMAIL */}
       <section className="container-x pb-20 md:pb-28 border-t border-line pt-16 md:pt-20">
-        <p className="eyebrow" data-reveal>
+        <p className="eyebrow section-label" data-reveal>
           Ou directement par e-mail
         </p>
         <a
@@ -54,7 +54,7 @@ export default function ContactPage() {
       {/* RÉSEAUX + INFOS */}
       <section className="container-x pb-28 md:pb-40 grid gap-16 md:grid-cols-12">
         <div className="md:col-span-7">
-          <p className="eyebrow mb-6" data-reveal>
+          <p className="eyebrow section-label mb-6" data-reveal>
             Réseaux
           </p>
           <ul className="border-t border-line">

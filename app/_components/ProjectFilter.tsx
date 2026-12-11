@@ -1,34 +1,36 @@
 import { FiSearch } from "react-icons/fi";
 
+type Option = { id: string; label: string; count: number };
+
 type Props = {
-  domains: { label: string; count: number }[];
-  domain: string;
+  options: Option[];
+  value: string;
   query: string;
   // Le filtre ne garde aucun état : il prévient le parent de chaque choix
-  onDomainChange: (domain: string) => void;
+  onChange: (id: string) => void;
   onQueryChange: (query: string) => void;
 };
 
-export const ALL = "Tous";
+export const ALL = "all";
 
-export default function ProjectFilter({ domains, domain, query, onDomainChange, onQueryChange }: Props) {
+export default function ProjectFilter({ options, value, query, onChange, onQueryChange }: Props) {
   return (
     <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-      <div role="group" aria-label="Filtrer par domaine" className="flex flex-wrap gap-3">
-        {domains.map((d) => {
-          const active = d.label === domain;
+      <div role="group" aria-label="Filtrer par cadre" className="flex flex-wrap gap-3">
+        {options.map((o) => {
+          const active = o.id === value;
           return (
             <button
-              key={d.label}
+              key={o.id}
               type="button"
-              onClick={() => onDomainChange(d.label)}
+              onClick={() => onChange(o.id)}
               aria-pressed={active}
               className={`rounded-full border px-5 py-2.5 text-sm transition-colors duration-300 ${
                 active ? "border-accent bg-accent text-ink" : "border-line-strong text-paper hover:border-paper"
               }`}
             >
-              {d.label}
-              <span className={`ml-2 font-mono text-xs ${active ? "text-ink/70" : "text-muted"}`}>{d.count}</span>
+              {o.label}
+              <span className={`ml-2 font-mono text-xs ${active ? "text-ink/70" : "text-muted"}`}>{o.count}</span>
             </button>
           );
         })}

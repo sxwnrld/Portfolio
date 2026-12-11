@@ -5,12 +5,6 @@ import Hero from "./_components/Hero";
 import { projects } from "./_data/projects";
 import { allSkills } from "./_data/site";
 
-const stats = [
-  { value: String(projects.length).padStart(2, "0"), label: "Projets réalisés" },
-  { value: String(new Set(allSkills).size), label: "Technologies" },
-  { value: "02", label: "Domaines : web & cybersécurité" },
-];
-
 export default function Home() {
   return (
     <>
@@ -24,7 +18,7 @@ export default function Home() {
               {allSkills.map((skill) => (
                 <li key={skill} className="flex items-center font-display text-2xl md:text-3xl font-semibold tracking-tight">
                   <span className="px-8">{skill}</span>
-                  <span className="text-accent text-base">✦</span>
+                  <span className="text-accent text-base">/</span>
                 </li>
               ))}
             </ul>
@@ -36,11 +30,11 @@ export default function Home() {
       <section className="container-x py-28 md:py-40">
         <div className="flex flex-wrap items-end justify-between gap-6 mb-14 md:mb-20">
           <div>
-            <p className="eyebrow" data-reveal>
-              (01) — Projets
+            <p className="eyebrow section-label" data-reveal>
+              Projets
             </p>
             <h2 data-reveal="1" className="mt-5 font-display font-bold tracking-tight text-[clamp(2.25rem,5vw,4rem)] leading-none">
-              Projets sélectionnés
+              Quelques projets
             </h2>
           </div>
           <Link href="/projets" data-reveal="2" className="group inline-flex items-center gap-2 text-sm">
@@ -73,26 +67,16 @@ export default function Home() {
 
       {/* À PROPOS */}
       <section className="container-x pb-28 md:pb-40 grid gap-12 md:grid-cols-12">
-        <p className="eyebrow md:col-span-4" data-reveal>
-          (02) — À propos
+        <p className="eyebrow section-label md:col-span-4" data-reveal>
+          À propos
         </p>
         <div className="md:col-span-8">
           <p data-reveal="1" className="font-display text-3xl md:text-5xl font-semibold leading-[1.1] tracking-tight">
-            Chaque projet est une occasion d’apprendre, d’affiner ma méthode et de livrer des solutions{" "}
-            <span className="text-muted">toujours plus abouties.</span>
+            J’ai commencé par la cybersécurité avant de passer au développement web.{" "}
+            <span className="text-muted">Aujourd’hui en Bachelor 2 à l’IIM, je cherche un stage.</span>
           </p>
 
-          <dl className="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-px bg-line border border-line rounded-2xl overflow-hidden">
-            {stats.map((s, i) => (
-              <div key={s.label} data-reveal={String(i + 2)} className="bg-ink p-6 md:p-8">
-                <dt className="sr-only">{s.label}</dt>
-                <dd className="font-display text-5xl font-bold tracking-tight">{s.value}</dd>
-                <dd className="mt-3 text-sm text-muted">{s.label}</dd>
-              </div>
-            ))}
-          </dl>
-
-          <Link href="/a-propos" data-reveal="3" className="group mt-12 inline-flex items-center gap-2 text-sm">
+          <Link href="/a-propos" data-reveal="2" className="group mt-12 inline-flex items-center gap-2 text-sm">
             <span className="link-underline">Mon parcours</span> <Arrow />
           </Link>
         </div>

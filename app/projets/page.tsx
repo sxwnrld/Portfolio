@@ -12,9 +12,9 @@ export default function ProjetsPage() {
   return (
     <>
       <PageHeader
-        eyebrow={`Projets — ${String(projects.length).padStart(2, "0")}`}
-        title="Projets."
-        intro="Refontes de sites en développement web et études en cybersécurité : une sélection des projets réalisés pendant mes études."
+        eyebrow={`${projects.length} projets`}
+        title="Mes projets."
+        intro="Des sites web faits à l’IIM, des études de cybersécurité faites à NEXA, et un projet perso de déploiement."
       />
 
       <ProjectGrid projects={projects} />

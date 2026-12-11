@@ -10,8 +10,8 @@ export default function PageHeader({
 }) {
   return (
     <header className="container-x pt-40 md:pt-48 pb-16 md:pb-24">
-      <p className="eyebrow fade-up">{eyebrow}</p>
-      <h1 className="mt-6 font-display font-bold tracking-tight leading-[0.95] text-[clamp(2.75rem,8vw,6.5rem)]">
+      <p className="eyebrow section-label fade-up">{eyebrow}</p>
+      <h1 className="mt-6 font-display font-bold tracking-tight leading-[0.95] text-[clamp(2.5rem,6.5vw,5.25rem)]">
         <span className="line-mask">
           <span className="rise [animation-delay:80ms]">{title}</span>
         </span>

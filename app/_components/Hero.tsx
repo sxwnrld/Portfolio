@@ -20,26 +20,25 @@ export default function Hero() {
 
       <div className="container-x relative min-w-0">
         <div className="flex flex-wrap items-center justify-between gap-4 mb-10 md:mb-14 fade-up">
-          <p className="eyebrow">Portfolio — {new Date().getFullYear()}</p>
+          <p className="eyebrow section-label">Portfolio — {new Date().getFullYear()}</p>
         </div>
 
-        {/* Taille calculée pour que "AKROUR." + le décalage tiennent dans la largeur */}
-        <h1 className="font-display font-extrabold uppercase leading-none tracking-[-0.03em] text-[clamp(3rem,12vw,9rem)]">
+        {/* Taille calculée pour que "AKROUR" + le décalage tiennent dans la largeur */}
+        <h1 className="font-display font-extrabold uppercase leading-none tracking-[-0.03em] text-[clamp(2.75rem,10vw,7.5rem)]">
           <span className="line-mask">
             <span className="rise">{site.firstName}</span>
           </span>
           <span className="line-mask">
             <span className="rise [animation-delay:120ms] md:pl-[0.75em]">
               {site.lastName}
-              <span className="text-accent">.</span>
             </span>
           </span>
         </h1>
 
         <div className="mt-12 md:mt-16 grid gap-10 md:grid-cols-12 md:items-end">
           <p className="fade-up [animation-delay:450ms] md:col-span-7 lg:col-span-6 text-lg md:text-xl text-paper/75 leading-relaxed">
-            Étudiant en développement web à l’IIM. Je conçois des sites et des applications web, du front-end au
-            back-end, avec une attention particulière à l’expérience utilisateur.
+            Actuellement en 2e année de développement web, je réalise des sites côté front comme côté back.
+            En parallèle, je mène aussi des projets personnels.
           </p>
           <div className="fade-up [animation-delay:600ms] md:col-span-5 lg:col-span-6 flex flex-wrap gap-3 md:justify-end">
             <Link href="/projets" className="group btn btn-primary">

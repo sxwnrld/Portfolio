@@ -9,11 +9,11 @@ export default function ContactCTA() {
       <div className="py-28 md:py-40 border-t border-line">
         <h2
           data-reveal
-          className="font-display font-bold tracking-tight leading-[0.95] text-[clamp(2.5rem,8vw,7rem)]"
+          className="font-display font-bold tracking-tight leading-[0.95] text-[clamp(2.25rem,6.5vw,5.5rem)]"
         >
-          Un stage, un projet{" "}?
+          Un stage à proposer{" "}?
           <br />
-          <span className="text-muted">Parlons-en.</span>
+          <span className="text-muted">Je suis preneur.</span>
         </h2>
         <div data-reveal="2" className="mt-12 flex flex-wrap items-center gap-4">
           <Link href="/contact" className="group btn btn-primary">

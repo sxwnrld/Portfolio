@@ -9,41 +9,40 @@ export const metadata = {
 };
 
 const interests = [
-  { icon: FiBookOpen, title: "Enseignement", text: "Je donne des cours, principalement de mathématiques." },
-  { icon: FiActivity, title: "Natation", text: "Un sport d’endurance et de régularité." },
-  { icon: FiTarget, title: "Tennis", text: "Concentration, stratégie et précision." },
+  { icon: FiBookOpen, title: "Enseignement", text: "Je donne des cours, surtout de maths." },
+  { icon: FiActivity, title: "Natation", text: "Ça demande de la régularité, et ça vide la tête." },
+  { icon: FiTarget, title: "Tennis", text: "Un sport où on réfléchit autant qu’on court." },
 ];
 
 export default function AProposPage() {
   return (
     <>
-      <PageHeader eyebrow="À propos" title="Développeur web en devenir." />
+      <PageHeader eyebrow="À propos" title="Un peu sur moi." />
 
       {/* PRÉSENTATION */}
       <section className="container-x pb-24 md:pb-32 grid gap-8 md:grid-cols-12">
-        <p className="eyebrow md:col-span-4" data-reveal>
-          (01) — Qui suis-je
+        <p className="eyebrow section-label md:col-span-4" data-reveal>
+          Présentation
         </p>
         <div className="md:col-span-8 space-y-8">
           <p data-reveal="1" className="font-display text-2xl md:text-4xl font-semibold leading-tight tracking-tight">
-            Étudiant en développement web, je vois chaque projet comme une opportunité d’apprendre, d’améliorer ma
-            méthode de travail et de développer des solutions toujours plus abouties.
+            Je n’ai pas commencé par le web : j’ai passé ma première année d’études en cybersécurité.
           </p>
           <p data-reveal="2" className="text-lg text-paper/75 leading-relaxed">
-            Après une première année en cybersécurité, je me suis orienté vers le développement web. Ce double
-            parcours m’apporte une sensibilité aux questions de sécurité dans tout ce que je construis.
+            Ensuite je suis passé au développement web, à l’IIM, où je suis aujourd’hui en deuxième année. De la
+            cybersécurité, j’ai gardé le réflexe de me demander ce qui peut mal tourner quand j’écris du code.
           </p>
           <p data-reveal="3" className="text-lg text-paper/75 leading-relaxed">
-            Mon objectif : devenir un développeur complet, capable de transformer des idées en solutions concrètes et
-            efficaces. Je suis actuellement à la recherche d’un stage pour mettre mes compétences en pratique.
+            Je cherche un stage en développement web, pour passer des projets d’école à des projets en
+            entreprise.
           </p>
         </div>
       </section>
 
       {/* PARCOURS */}
       <section className="container-x pb-24 md:pb-32 grid gap-8 md:grid-cols-12">
-        <h2 className="eyebrow md:col-span-4" data-reveal>
-          (02) — Parcours
+        <h2 className="eyebrow section-label md:col-span-4" data-reveal>
+          Parcours
         </h2>
         <ol className="md:col-span-8 border-t border-line">
           {parcours.map((step, i) => (
@@ -65,8 +64,8 @@ export default function AProposPage() {
 
       {/* CENTRES D'INTÉRÊT */}
       <section className="container-x pb-28 md:pb-40 grid gap-8 md:grid-cols-12">
-        <h2 className="eyebrow md:col-span-4" data-reveal>
-          (03) — En dehors du code
+        <h2 className="eyebrow section-label md:col-span-4" data-reveal>
+          En dehors du code
         </h2>
         <ul className="md:col-span-8 grid gap-4 sm:grid-cols-3">
           {interests.map(({ icon: Icon, title, text }, i) => (

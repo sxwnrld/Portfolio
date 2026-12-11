@@ -4,7 +4,7 @@ Portfolio personnel développé avec Next.js, React et Tailwind CSS, déployé s
 
 **Site en ligne :** <https://frontend-portfolio-psi-mauve.vercel.app>
 
-Il présente mon profil, mes compétences et mes projets en développement web à travers une interface moderne et responsive.
+On y trouve mes projets, mes compétences, mon parcours et un formulaire de contact.
 
 ## Pages
 

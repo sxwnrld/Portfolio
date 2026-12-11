@@ -1,4 +1,5 @@
 import type { Project } from "../_data/projects";
+import TerminalCover from "./TerminalCover";
 
 // Position du halo violet, différente pour chaque projet
 const glows = [
@@ -18,6 +19,8 @@ export default function ProjectCover({
   index: number;
   large?: boolean;
 }) {
+  if (project.theme === "terminal") return <TerminalCover project={project} large={large} />;
+
   return (
     <div
       className={`relative overflow-hidden rounded-2xl border border-line bg-surface ${
